@@ -18,7 +18,7 @@ No caso da ESP32, não é necessário compilar e gravar de forma separada, pois 
 
 6. Por último, existem três opções:
 
-   * ESP32 para o Hoverboard [versão para Controle Remoto](https://github.com/YujiKF/FirmwareHoverCR/tree/main/ESP32_HoverCR/HoverboardESP32) e [versão de DEBUG](https://github.com/YujiKF/FirmwareHoverCR/tree/main/ESP32_HoverCR/BluetoothHoverCR), que recebe e envia telemetria por Bluetooth, assim como pelo Monitor Serial do Arduino IDE)
+   * ESP32 para o Hoverboard [versão para Controle Remoto](https://github.com/YujiKF/FirmwareHoverCR/tree/main/ESP32_HoverCR/HoverboardESP32) e [versão de DEBUG](https://github.com/YujiKF/FirmwareHoverCR/tree/main/ESP32_HoverCR/BluetoothHoverCR), que recebe e envia telemetria por Bluetooth, assim como pelo Monitor Serial do Arduino IDE
    * ESP32 para o [Controle Remoto](https://github.com/YujiKF/FirmwareHoverCR/tree/main/ControleRemoto)
 
 7. Basta abrir o arquivo a ser utilizado:
